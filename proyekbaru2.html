@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyek Baru - Tahap 2</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">Constructive</div>
+    <input type="text" class="search" placeholder="Pencarian">
+    <div class="user-menu">
+      <span class="notif">🔔</span>
+      <img src="user.jpg" alt="User" class="user-avatar">
+    </div>
+  </div>
+
+  <!-- Container -->
+  <div class="container">
+    <div class="breadcrumb">Beranda > Proyek Baru</div>
+    <h2>Proyek Baru</h2>
+
+    <div class="form-card">
+      <h3>Membuat proyek baru</h3>
+      <p class="subtitle">Lengkapi detail proyek dibawah ini.</p>
+
+      <!-- Tanggal mulai -->
+      <label for="tanggal-mulai">Tanggal mulai</label>
+      <input type="date" id="tanggal-mulai" placeholder="dd/mm/yyyy">
+
+      <!-- Tanggal selesai -->
+      <label for="tanggal-selesai">Tanggal selesai</label>
+      <input type="date" id="tanggal-selesai" placeholder="dd/mm/yyyy">
+
+      <!-- Anggaran -->
+      <label for="anggaran">Anggaran Proyek</label>
+      <input type="text" id="anggaran" placeholder="Rp. 1.000.000.000">
+
+      <!-- Tambah anggota tim -->
+      <label for="anggota">Tambah Anggota Tim <span class="optional">(Opsional)</span></label>
+      <div class="inline-input">
+        <input type="email" id="anggota" placeholder="Email atau Username">
+        <button class="btn primary">Undang</button>
+      </div>
+
+      <!-- Buat proyek -->
+      <button class="btn primary full-width">Buat Proyek</button>
+    </div>
+
+    <!-- Tombol kembali -->
+    <a href="proyekbaru.html" class="btn secondary">← Sebelumnya</a>
+  </div>
+</body>
+</html>
